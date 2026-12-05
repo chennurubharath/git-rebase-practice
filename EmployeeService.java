@@ -1,10 +1,18 @@
 public class EmployeeService {
 
-    public String getEmployeeName() {
+     public String getColligueEmployeeName() {
         return "Amit";
     }
 
-    public int getEmployeeSalary() {
+    public int getColligueEmployeeSalary() {
         return 60000;
+    }
+
+    public String getEmployeeName() {
+        return "Rahul";
+    }
+
+    public int getEmployeeSalary() {
+        return 50000;
     }
 }
