@@ -1,10 +1,10 @@
 public class EmployeeService {
 
-    public String getEmployeeName() {
-        return "Amit";
+    public int getEmployeeSalary() {
+        return 50000;
     }
 
-    public int getEmployeeSalary() {
-        return 60000;
+    public String getEmployeeLocation() {
+        return "Bangalore";
     }
 }
